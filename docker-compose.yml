@@ -17,7 +17,7 @@ services:
       start_period: 30s
 
   flaskapp:
-    build: .
+    image: ujju17/two-tier-flask-app:latest
     environment:
       MYSQL_HOST: mysql
       MYSQL_USER: root
